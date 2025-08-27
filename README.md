@@ -24,7 +24,7 @@ int main() {
 
     while(i <= N) {
         sum += i;
-        i += 2;  // jump to next even
+        i += 2; 
     }
 
     printf("Sum of even numbers = %d\n", sum);
